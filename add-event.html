@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Event</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #ffffff;
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .form-container {
+            width: 50%;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+            color: #555;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+  <div class="navbar">
+  <div class="hamburger" onclick="toggleDropdown()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</div>
+
+
+<div id="dropdownMenu" class="dropdown">
+  <a href="index.html">Home</a>
+  <a href="add-event.html">Add Event</a>
+  <a href="view-events.html">View Events</a>
+      <a href="view-participants.html">View Participants</a>
+
+  <a href="add-participant.html">Add Participant</a>
+  <a href="register-event.html">Register Event</a>
+</div>
+
+    <div class="form-container">
+        <h1>Add New Event</h1>
+
+     <label>Event ID:</label>
+<input type="number" id="eventId" placeholder="Enter event ID">
+
+<label>Event Name:</label>
+<input type="text" id="eventName" placeholder="Enter event name">
+
+<label>Date:</label>
+<input type="date" id="eventDate">
+
+<label>Capacity:</label>
+<input type="number" id="eventCap" placeholder="Enter total seats">
+
+<button onclick="addEvent()">Add Event</button>
+
+    </div>
+    <script src="script.js"></script>
+    <script>
+function toggleDropdown() {
+  const menu = document.getElementById("dropdownMenu");
+  menu.style.display =
+    menu.style.display === "block" ? "none" : "block";
+}
+</script>
+
+
+</body>
+</html>

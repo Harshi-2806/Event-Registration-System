@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register for Event</title>
+    <link rel="stylesheet" href="style.css"> <!-- Keep your main CSS -->
+
+    <!-- GOOGLE‑FORM STYLE ONLY FOR THIS PAGE -->
+    <style>
+        body {
+            background: #ffffff !important;   /* White background */
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+        }
+
+        .form-wrapper {
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 12px;
+            padding: 30px 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 600;
+            color: #5b2cff;   /* Google Form purple */
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        label {
+            font-size: 16px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 14px;
+            border-radius: 8px;
+            border: 1.5px solid #d8d8d8;
+            margin-top: 6px;
+            margin-bottom: 18px;
+            font-size: 15px;
+            background: #fafafa;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #5b2cff;
+            box-shadow: 0 0 5px rgba(91, 44, 255, 0.4);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #5b2cff;
+            color: white;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #4a21d1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+  <div class="hamburger" onclick="toggleDropdown()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</div>
+
+
+<div id="dropdownMenu" class="dropdown">
+  <a href="index.html">Home</a>
+  <a href="add-event.html">Add Event</a>
+  <a href="view-events.html">View Events</a>
+    <a href="view-participants.html">View Participants</a>
+  <a href="add-participant.html">Add Participant</a>
+  <a href="register-event.html">Register Event</a>
+</div>
+
+
+
+
+    <!-- FORM CARD -->
+    <div class="form-wrapper">
+        <h2>Event Registration</h2>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Select Event</label>
+            <select>
+                <option>Select an event</option>
+                <option>Coding Workshop</option>
+                <option>Music Fest</option>
+                <option>Sports Day</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+    <script>
+function toggleDropdown() {
+  const menu = document.getElementById("dropdownMenu");
+  menu.style.display =
+    menu.style.display === "block" ? "none" : "block";
+}
+</script>
+
+
+</body>
+</html>

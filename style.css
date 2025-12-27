@@ -1,0 +1,228 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ff512f, #dd2476, #24c6dc, #514a9d);
+    background-size: 300% 300%;
+    animation: gradientMove 10s infinite ease-in-out;
+    color: white;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+}
+
+
+/* HAMBURGER */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger div {
+    width: 32px;
+    height: 4px;
+    background: yellow;
+    border-radius: 2px;
+}
+
+/* LOGO */
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* DROPDOWN MENU */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    background: rgba(255,255,255,0.95);
+    padding: 10px 0;
+    border-radius: 6px;
+    z-index: 1000;        /* ADD THIS */
+}
+
+
+.dropdown a {
+    color: yellow;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+}
+
+/* HOME CONTENT */
+.home-container {
+    text-align: center;
+    margin-top: 120px;
+}
+
+button {
+    background: yellow;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    background: #ffea66;
+}
+.form-page {
+    background: #f1f3f4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.form-card {
+    background: white;
+    width: 420px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.form-card h2 {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.form-card label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-card input,
+.form-card select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+    border-bottom-color: #1a73e8;
+}
+
+.form-card button {
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.form-card h2,
+.form-card th,
+.form-card td {
+  color: #333;
+}
+/* -------- GOOGLE FORM STYLE FIX -------- */
+
+.form-page {
+  background: #f1f3f4;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+.form-card {
+  background: #ffffff;
+  width: 600px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  color: #333;   /* IMPORTANT */
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 500;
+  color: #202124;
+}
+
+/* TABLE STYLE (Google Form like) */
+.form-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.form-card th {
+  text-align: left;
+  padding: 12px;
+  background: #f8f9fa;
+  color: #4b4c4e;
+  font-weight: 500;
+}
+
+.form-card td {
+  padding: 12px;
+  border-bottom: 1px solid #0c0c0c;
+  color: #0e0e0e;
+}
+
+.form-card tr:hover {
+  background: #f1f3f4;
+}
+.hamburger {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger div {
+  width: 32px;
+  height: 4px;
+  border-radius: 2px;
+  background: black;   /* DEFAULT for all pages */
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 65px;
+  left: 20px;
+  background: white;
+  border-radius: 6px;
+}
+
+.dropdown.show {
+  display: block;
+}
+
+.dropdown a {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown {
+  z-index: 1000;
+}

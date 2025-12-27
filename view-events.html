@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Events</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+</head>
+
+<body class="form-page">
+    <div class="navbar">
+  <div class="hamburger" onclick="toggleDropdown()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</div>
+
+
+<div id="dropdownMenu" class="dropdown">
+  <a href="index.html">Home</a>
+  <a href="add-event.html">Add Event</a>
+  <a href="view-events.html">View Events</a>
+      <a href="view-participants.html">View Participants</a>
+
+  <a href="add-participant.html">Add Participant</a>
+  <a href="register-event.html">Register Event</a>
+</div>
+
+
+
+  <div class="form-card">
+    <h2>Events List</h2>
+    <table id="eventsTable" style="width:100%">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Date</th>
+    <th>Capacity</th>
+    <th>Registered</th>
+    <th>Action</th>
+  </tr>
+</table>
+
+    
+  </div>
+<script>
+function toggleDropdown() {
+  const menu = document.getElementById("dropdownMenu");
+  menu.style.display =
+    menu.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

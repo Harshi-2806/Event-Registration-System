@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register Event</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- ONLY ONE script, loaded once -->
+  <script src="script.js" defer></script>
+</head>
+
+<body class="form-page">
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="hamburger" onclick="toggleDropdown()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <!-- DROPDOWN -->
+  <div id="dropdownMenu" class="dropdown">
+    <a href="index.html">Home</a>
+    <a href="add-event.html">Add Event</a>
+    <a href="view-events.html">View Events</a>
+    <a href="view-participants.html">View Participants</a>
+    <a href="add-participant.html">Add Participant</a>
+    <a href="register-event.html">Register Event</a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="form-card">
+    <h2>Register for Event</h2>
+
+    <label>Select Event</label>
+    <select id="regEventSelect">
+      <option value="">-- Select Event --</option>
+    </select>
+
+    <label>Select Participant</label>
+    <select id="regPartSelect">
+      <option value="">-- Select Participant --</option>
+    </select>
+
+    <button onclick="registerParticipantFromDropdown()">
+      Register
+    </button>
+  </div>
+
+  <!-- DROPDOWN SCRIPT -->
+  <script>
+    function toggleDropdown() {
+      const menu = document.getElementById("dropdownMenu");
+      menu.style.display = menu.style.display === "block" ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>

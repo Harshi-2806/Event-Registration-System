@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<link rel="stylesheet" href="style.css" />
+
+<style>
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ff512f, #dd2476, #24c6dc, #514a9d);
+    background-size: 300% 300%;
+    animation: gradientMove 10s infinite ease-in-out;
+    color: white;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+.hamburger {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hamburger div {
+    width: 32px;
+    height: 4px;
+    background: yellow;
+    border-radius: 2px;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    background: rgba(255,255,255,0.95);
+    padding: 10px 0;
+    border-radius: 6px;
+    z-index: 1000;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px 20px;
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.dropdown a:hover {
+    background: #ffe066;
+}
+
+.home-container {
+    text-align: center;
+    margin-top: 140px;
+}
+
+.home-container h1 {
+    font-size: 55px;
+}
+
+.home-container p {
+    font-size: 22px;
+}
+.home-page .hamburger div {
+  background: yellow;
+}
+
+button {
+    background: yellow;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background: #ffdd57; }
+</style>
+</head>
+
+<body>
+<body class="home-page">
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="hamburger" onclick="toggleDropdown()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</div>
+
+<!-- DROPDOWN MENU -->
+<div id="dropdownMenu" class="dropdown">
+  <a href="index.html">Home</a>
+  <a href="add-event.html">Add Event</a>
+  <a href="view-events.html">View Events</a>
+  <a href="add-participant.html">Add Participant</a>
+  <a href="view-participants.html">View Participants</a>
+  <a href="register-event.html">Register Event</a>
+</div>
+
+<!-- HOME CONTENT -->
+<div class="home-container">
+  <h1>Welcome to Event Registration System</h1>
+  <p>Your one‑stop platform to explore and register instantly.</p>
+
+  <button onclick="location.href='view-events.html'">View Events</button>
+  <button style="margin-left:15px" onclick="location.href='register-event.html'">
+    Register Event
+  </button>
+</div>
+
+<!-- ONLY THIS SCRIPT -->
+<script>
+function toggleDropdown() {
+  const menu = document.getElementById("dropdownMenu");
+  menu.style.display =
+    menu.style.display === "block" ? "none" : "block";
+}
+</script>
+
+
+</body>
+</html>
